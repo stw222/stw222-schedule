@@ -3022,12 +3022,12 @@
     },
     {
       "date": "2026-12-1",
-      "title": "TBD",
-      "category": "TBD",
+      "title": "Anchorage Center",
+      "category": "atc",
       "startTime": "19:00",
-      "description": "TBD",
+      "description": "Tuesday on Anchorage Center",
       "image": "",
-      "offset": "360"
+      "offset": "300"
     },
     {
       "date": "2026-12-2",
