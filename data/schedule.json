@@ -3121,12 +3121,12 @@
     },
     {
       "date": "2026-12-12",
-      "title": "TBD",
-      "category": "TBD",
+      "title": "HCF Center",
+      "category": "flying",
       "startTime": "19:00",
-      "description": "",
-      "image": "",
-      "offset": "360"
+      "description": "Welcome to Hawaii!\nI'll staff HCF Center, HCF approach, or whatever position is available.",
+      "image": "https://i.imgur.com/1Zk77Q1.png",
+      "offset": "300"
     },
     {
       "date": "2026-12-13",
