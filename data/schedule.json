@@ -3148,10 +3148,10 @@
     },
     {
       "date": "2026-12-15",
-      "title": "GA Tuesday: Fly-In",
+      "title": "Mly-In Thursday: Dollywood Dash",
       "category": "flying",
       "startTime": "19:00",
-      "description": "KWRI\nhttps://www.thepilotclub.org/dispatch/ga-tuesday-15dec2026",
+      "description": "https://www.thepilotclub.org/dispatch/sbr-tpc-fly-in-thursday-17dec2026",
       "image": "https://images.squarespace-cdn.com/content/v1/614689d3918044012d2ac1b4/dd996932-18a6-456c-8074-7ff4ea90edd6/GAT_15dec2026.png",
       "offset": "300"
     },
@@ -3162,6 +3162,15 @@
       "startTime": "19:00",
       "description": "Come fly into, out of, or over the top of Indy Center!",
       "image": "https://i.imgur.com/KcZGWSV.png",
+      "offset": "300"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "GA Tuesday: Fly-In",
+      "category": "flying",
+      "startTime": "19:00",
+      "description": "KWRI\nhttps://www.thepilotclub.org/dispatch/ga-tuesday-15dec2026",
+      "image": "https://cdn.vatusa.net/event-banners/ztl/b2dbee7fe2315681310c271bb1740c37.png",
       "offset": "300"
     }
   ],
