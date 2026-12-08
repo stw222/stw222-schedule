@@ -3190,6 +3190,15 @@
       "description": "Welcome to Hawaii!\nATC Position: TBA",
       "image": "https://cdn.vatusa.net/event-banners/hcf/c7dfddfa98785ae8f0d35d799a3d713a.png",
       "offset": "300"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "no stream",
+      "category": "no stream",
+      "startTime": "19:00",
+      "description": "Christmas with part of the family",
+      "image": "",
+      "offset": "300"
     }
   ],
   "categories": {
