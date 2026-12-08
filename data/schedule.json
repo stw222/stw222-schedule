@@ -3181,6 +3181,15 @@
       "description": "Featuring ORD, MDW, & MKE:\nhttps://www.vatusa.net/events/12601",
       "image": "https://cdn.vatusa.net/event-banners/zau/fa5063cbb1265f3de4fe738ea9de88a3.png",
       "offset": "300"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "HCF Center - Pacific Lei Over",
+      "category": "flying",
+      "startTime": "12:50",
+      "description": "Welcome to Hawaii!\nATC Position: TBA",
+      "image": "https://cdn.vatusa.net/event-banners/hcf/c7dfddfa98785ae8f0d35d799a3d713a.png",
+      "offset": "300"
     }
   ],
   "categories": {
