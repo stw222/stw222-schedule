@@ -3172,6 +3172,15 @@
       "description": "https://www.thepilotclub.org/dispatch/sbr-tpc-fly-in-thursday-17dec2026",
       "image": "https://images.squarespace-cdn.com/content/v1/614689d3918044012d2ac1b4/dd996932-18a6-456c-8074-7ff4ea90edd6/GAT_15dec2026.png",
       "offset": "300"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Indy Center: Home for the Holidays FNO",
+      "category": "atc",
+      "startTime": "19:00",
+      "description": "Featuring ORD, MDW, & MKE:\nhttps://www.vatusa.net/events/12601",
+      "image": "https://cdn.vatusa.net/event-banners/zau/fa5063cbb1265f3de4fe738ea9de88a3.png",
+      "offset": "300"
     }
   ],
   "categories": {
