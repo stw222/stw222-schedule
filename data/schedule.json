@@ -3226,6 +3226,15 @@
       "description": "Come fly into, out of, or over the top of Indy Center!",
       "image": "https://i.imgur.com/KcZGWSV.png",
       "offset": "300"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "TBD",
+      "category": "tbd",
+      "startTime": "19:00",
+      "description": "",
+      "image": "",
+      "offset": "300"
     }
   ],
   "categories": {
