@@ -3307,6 +3307,24 @@
       "description": "Come fly into, out of, or over the top of Indy Center!",
       "image": "https://i.imgur.com/KcZGWSV.png",
       "offset": "300"
+    },
+    {
+      "date": "2027-1-2",
+      "title": "no stream",
+      "category": "no stream",
+      "startTime": "19:00",
+      "description": "",
+      "image": "",
+      "offset": "300"
+    },
+    {
+      "date": "2027-1-3",
+      "title": "flying in Hawaii",
+      "category": "flying",
+      "startTime": "19:00",
+      "description": "https://vhcf.net/pilot_passport",
+      "image": "",
+      "offset": "300"
     }
   ],
   "categories": {
