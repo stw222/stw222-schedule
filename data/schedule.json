@@ -3343,6 +3343,24 @@
       "description": "https://www.vatusa.net/events/12610",
       "image": "https://cdn.vatusa.net/event-banners/zob/6795cc2af5c77bd10b4a351807e97242.png",
       "offset": "360"
+    },
+    {
+      "date": "2027-1-6",
+      "title": "Indy Center",
+      "category": "atc",
+      "startTime": "18:50",
+      "description": "Come fly into, out of, or over the top of Indy Center!\nNeighboring event: https://www.vatusa.net/events/12609",
+      "image": "https://i.imgur.com/preWo5Q.png",
+      "offset": "300"
+    },
+    {
+      "date": "2027-1-7",
+      "title": "Memphis Center",
+      "category": "atc",
+      "startTime": "19:00",
+      "description": "Come fly to Memphis Center / ZME",
+      "image": "https://live.staticflickr.com/65535/55226224414_a933ca3b7e_b.jpg",
+      "offset": "300"
     }
   ],
   "categories": {
