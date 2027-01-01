@@ -3406,6 +3406,15 @@
       "description": "??? > KBTV > ???\nhttps://www.vatusa.net/events/12605",
       "image": "https://cdn.vatusa.net/event-banners/zbw/14cc095915968ccd038258550494b994.png",
       "offset": "360"
+    },
+    {
+      "date": "2027-1-13",
+      "title": "A Northwest Arkansas Winter",
+      "category": "atc",
+      "startTime": "18:55",
+      "description": "Memphis Center or Razorback approach or one of the towers in the area\nhttps://www.vatusa.net/events/12625",
+      "image": "https://cdn.vatusa.net/event-banners/zme/07537fd7c96d082f3f65d7153f2d1dd2.png",
+      "offset": "300"
     }
   ],
   "categories": {
