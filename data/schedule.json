@@ -3388,6 +3388,24 @@
       "description": "??? > MUHA\nhttps://my.vatsim.net/events/havana-sunday-service-270",
       "image": "https://vatsim-my.nyc3.digitaloceanspaces.com/events/U2R145eWW7F3mtjr98qmjhQVG3DW9Sh8d6yUob99.png",
       "offset": "360"
+    },
+    {
+      "date": "2027-1-11",
+      "title": "The Division 2",
+      "category": "division2",
+      "startTime": "19:00",
+      "description": "This game is actually kinda cool\nCheck if it is discounted: https://steamdb.info/app/2221490/",
+      "image": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwallpapers.com%2Fimages%2Fhd%2Fthe-division-2-rescue-team-ksvwkrsdg1v5pg4w.jpg&f=1&nofb=1&ipt=54b778565218a47d6b6a9909da5c4687b88de1ec26f38cf9969c978340d130e9&ipo=images",
+      "offset": "360"
+    },
+    {
+      "date": "2027-1-12",
+      "title": "Burlington Facility showcase",
+      "category": "flying",
+      "startTime": "19:00",
+      "description": "??? > KBTV > ???\nhttps://www.vatusa.net/events/12605",
+      "image": "https://cdn.vatusa.net/event-banners/zbw/14cc095915968ccd038258550494b994.png",
+      "offset": "360"
     }
   ],
   "categories": {
