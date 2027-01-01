@@ -3370,6 +3370,15 @@
       "description": "",
       "image": "",
       "offset": "300"
+    },
+    {
+      "date": "2027-1-9",
+      "title": "Pack your Skees",
+      "category": "flying",
+      "startTime": "19:00",
+      "description": "MSO > BZN > PVU\nhttps://www.vatusa.net/events/12614",
+      "image": "https://cdn.vatusa.net/event-banners/zlc/340d9152e732208c3bec52d95c89b9fc.jpg",
+      "offset": "360"
     }
   ],
   "categories": {
