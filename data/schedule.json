@@ -3379,6 +3379,15 @@
       "description": "MSO > BZN > PVU\nhttps://www.vatusa.net/events/12614",
       "image": "https://cdn.vatusa.net/event-banners/zlc/340d9152e732208c3bec52d95c89b9fc.jpg",
       "offset": "360"
+    },
+    {
+      "date": "2027-1-10",
+      "title": "Havana Sunday Service",
+      "category": "flying",
+      "startTime": "14:00",
+      "description": "??? > MUHA\nhttps://my.vatsim.net/events/havana-sunday-service-270",
+      "image": "https://vatsim-my.nyc3.digitaloceanspaces.com/events/U2R145eWW7F3mtjr98qmjhQVG3DW9Sh8d6yUob99.png",
+      "offset": "360"
     }
   ],
   "categories": {
