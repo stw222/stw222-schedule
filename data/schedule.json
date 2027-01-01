@@ -3424,6 +3424,15 @@
       "description": "https://www.vatusa.net/events/12599",
       "image": "https://cdn.vatusa.net/event-banners/zfw/0c982823ae2b98f18a5635f559e166da.png",
       "offset": "360"
+    },
+    {
+      "date": "2027-1-15",
+      "title": "Indy Center: Honoring the dream FNO",
+      "category": "atc",
+      "startTime": "18:50",
+      "description": "https://www.vatusa.net/events/12622",
+      "image": "https://cdn.vatusa.net/event-banners/ztl/7b7725aa1ee36d09b0d8df5a2b5b5329.png",
+      "offset": "300"
     }
   ],
   "categories": {
