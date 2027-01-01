@@ -3415,6 +3415,15 @@
       "description": "Memphis Center or Razorback approach or one of the towers in the area\nhttps://www.vatusa.net/events/12625",
       "image": "https://cdn.vatusa.net/event-banners/zme/07537fd7c96d082f3f65d7153f2d1dd2.png",
       "offset": "300"
+    },
+    {
+      "date": "2027-1-14",
+      "title": "The Big Country Blitz",
+      "category": "flying",
+      "startTime": "19:00",
+      "description": "https://www.vatusa.net/events/12599",
+      "image": "https://cdn.vatusa.net/event-banners/zfw/0c982823ae2b98f18a5635f559e166da.png",
+      "offset": "360"
     }
   ],
   "categories": {
